@@ -27,7 +27,6 @@ ogrenciyas = [yasyigit,yasada,yascınar]
 yigitnot = (ogrenci1[3][0] + ogrenci1[3][1] + ogrenci1[3][2] ) / 3
 adanot = (ogrenci2[3][0] + ogrenci2[3][1] + ogrenci2[3][2] ) / 3
 cınarnot = (ogrenci3[3][0] + ogrenci3[3][1] + ogrenci3[3][2] ) / 3
-
 notort = [yigitnot,adanot,cınarnot]
 
 print(notort)
