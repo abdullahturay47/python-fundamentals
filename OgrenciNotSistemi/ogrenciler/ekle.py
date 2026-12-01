@@ -1,3 +1,5 @@
+from data.ogrenci_verileri import ogrencileri_kaydet
+
 def ogrenci_ekle(ogrenciler):
     print("Öğrenci ekleme bölümüne hoş geldiniz.")
 
@@ -12,5 +14,6 @@ def ogrenci_ekle(ogrenciler):
     }
 
     ogrenciler.append(ogrenci)
+    ogrencileri_kaydet(ogrenciler)
 
     print("Öğrenci başarıyla eklendi.")

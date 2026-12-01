@@ -5,3 +5,7 @@ def ogrencileri_yukle():
         ogrenciler = json.load(dosya)
 
     return ogrenciler
+
+def ogrencileri_kaydet(ogrenciler):
+    with open("data/ogrenciler.json", "w", encoding="utf-8") as dosya:
+        json.dump(ogrenciler, dosya, ensure_ascii=False, indent=4)
