@@ -2,6 +2,9 @@
 from ogrenciler.ekle import ogrenci_ekle
 from data.ogrenci_verileri import ogrencileri_yukle
 from ogrenciler.listele import ogrenci_listele
+from ogrenciler.isimler import ogrenci_islemleri
+from notlar.isimler import not_islemleri
+from notlar.ortalama import not_ortalama
 
 uygulamaAdi = '      ÖĞRENCİ NOT SİSTEMİNE'
 kullancimsj = '         Hoş Geldiniz'
@@ -34,14 +37,14 @@ while secim != "5":
     print("Seçiminiz:", secim)
 
     if secim == "1":
-        ogrenci_ekle(ogrenciler)
+     ogrenci_islemleri(ogrenciler)
 
     elif secim == "2":
-        print("Not İşlemleri bölümüne hoş geldiniz.")
+        not_islemleri(ogrenciler)
 
     elif secim == "3":
-        print("Not Ortalaması bölümüne hoş geldiniz.")
-
+        not_ortalama(ogrenciler)
+        
     elif secim == "4":
          print("Öğrenci Listesi")
          ogrenci_listele(ogrenciler)

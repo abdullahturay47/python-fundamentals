@@ -1,10 +1,9 @@
 [
     {
-        "ad": "ahmet turay",
-        "notlar": []
-    },
-    {
-        "ad": "abdullah turay",
-        "notlar": []
+        "ad": "Ahmet Turay",
+        "notlar": [
+            90,
+            100
+        ]
     }
 ]
